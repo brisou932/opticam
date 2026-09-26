@@ -1,5 +1,5 @@
 {
-  "version": "1.1.3",
+  "version": "1.1.4",
   "url": "https://github.com/brisou932/opticam/releases/latest/download/OptiCam-Setup.exe",
-  "notes": "Nouveautes : retouche beaute, eclaircissement auto (pieces sombres), accessoires visage (lunettes, moustache, casquette...), cache-visage, nouveaux effets d ambiance (confettis, etincelles, bulles, braises) + pluie/neige ameliorees. Et lancement sans fenetre noire."
+  "notes": "Connexion du telephone plus fiable (pare-feu, diagnostic) et messages clairs si la camera ne demarre pas."
 }
