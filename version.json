@@ -1,5 +1,6 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "url": "https://github.com/brisou932/opticam/releases/latest/download/OptiCam-Setup.exe",
-  "notes": "Connexion du telephone plus fiable (pare-feu, diagnostic) et messages clairs si la camera ne demarre pas."
+  "notes": "La création de compte remarche, et l’appli s’ouvre même si le serveur est en panne.",
+  "server": "https://chef05.optiwear.fr/opticam"
 }
