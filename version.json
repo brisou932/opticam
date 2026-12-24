@@ -1,6 +1,6 @@
 {
-  "version": "1.1.5",
+  "version": "1.2.0",
   "url": "https://github.com/brisou932/opticam/releases/latest/download/OptiCam-Setup.exe",
-  "notes": "La création de compte remarche, et l’appli s’ouvre même si le serveur est en panne.",
+  "notes": "Le téléphone se connecte tout seul : plus rien à régler",
   "server": "https://chef05.optiwear.fr/opticam"
 }
