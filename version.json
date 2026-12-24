@@ -1,6 +1,7 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/brisou932/opticam/releases/latest/download/OptiCam-Setup.exe",
-  "notes": "Le téléphone se connecte tout seul : plus rien à régler",
+  "version": "1.2.1",
+  "url": "https://github.com/brisou932/opticam/releases/download/v1.2.1/OptiCam-Setup.exe",
+  "sha256": "967c29ee2c96a573a8fffffd9b1f7b5eda9589f8faee0b0014fe966127854cc6",
+  "notes": "Le téléphone se connecte tout seul, et OptiCam se met à jour tout seul",
   "server": "https://chef05.optiwear.fr/opticam"
 }
